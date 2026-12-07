@@ -11,7 +11,7 @@ export const botConfig = {
   // - "invisible" = appears offline
   presence: {
     // Current online state shown on Discord.
-    status: "online",
+    status: "do-not-disturb",
 
     // Activity lines shown under the bot name.
     // `type` number mapping from Discord:
@@ -23,8 +23,8 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "discord.gg/outflex", // required by Discord API, not shown in the client
-        state: "stalking",     // this is what people actually see
+        name: "SRT ALEX", // required by Discord API, not shown in the client
+        state: "discord.gg/outflex",     // this is what people actually see
         type: 3,               // Custom
       },
     ],
@@ -68,7 +68,7 @@ export const botConfig = {
 
     // Embed colors by application status.
     statusColors: {
-      pending: "#FFA500",
+      pending: "#000000",
       approved: "#00FF00",
       denied: "#FF0000",
     },
